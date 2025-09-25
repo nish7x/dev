@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "nish7x",
+    "email": "[email protected]"
+  },
+  "records": {
+    "CNAME": "nish.is-a.dev"
+  },
+  "proxied": true
+}
